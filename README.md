@@ -16,35 +16,11 @@
 
 ## 安装
 
-同一份 `SKILL.md` 放在这些位置，方便不同工具直接读到：
+把下面这句发给 Claude Code 或 Codex：
 
-- `voice-to-social-post/SKILL.md`：通用副本
-- `.claude/skills/voice-to-social-post/SKILL.md`：Claude Code
-- `.agents/skills/voice-to-social-post/SKILL.md`：Codex、Cursor / Grok Build、Gemini CLI 等
-- `.github/skills/voice-to-social-post/SKILL.md`：GitHub Copilot
-
-### 手机上
-
-手机浏览器打不开终端，所以不要用下面的 `npx` 命令。
-
-1. 下载这个压缩包：[voice-to-social-post-skill.zip](https://github.com/lxu0101/voice-to-social-post/releases/latest/download/voice-to-social-post-skill.zip)。里面是 `voice-to-social-post/SKILL.md`。
-2. 在 Grok Bot 里，把仓库链接发给它，并说：请安装这个 skill。手机上的 Grok Bot 对话可以这样做，不需要命令行。
-3. Claude Code、Codex 这类装在电脑上的工具，仍然要在电脑上安装。
-
-### 电脑上，一次装到多个工具
-
-```bash
-npx skills add lxu0101/voice-to-social-post -g -a claude-code -a codex -a cursor -a github-copilot -y
 ```
-
-只装其中一个时，只保留对应的 `-a`。
-
-也可以手动复制 `voice-to-social-post` 文件夹：
-
-- Claude Code：`~/.claude/skills/voice-to-social-post/`
-- Codex：`~/.agents/skills/voice-to-social-post/`
-- Cursor / Grok Build：`~/.agents/skills/voice-to-social-post/` 或 `~/.cursor/skills/voice-to-social-post/`
-- GitHub Copilot：`~/.copilot/skills/voice-to-social-post/` 或项目里的 `.github/skills/voice-to-social-post/`
+help me install this product using the link https://github.com/lxu0101/voice-to-social-post
+```
 
 ## 使用
 
