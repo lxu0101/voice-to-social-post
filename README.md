@@ -29,7 +29,7 @@
 
 1. 下载这个压缩包：[voice-to-social-post-skill.zip](https://github.com/lxu0101/voice-to-social-post/releases/latest/download/voice-to-social-post-skill.zip)。里面是 `voice-to-social-post/SKILL.md`。
 2. 在 Grok Bot 里，把仓库链接发给它，并说：请安装这个 skill。手机上的 Grok Bot 对话可以这样做，不需要命令行。
-3. 在 Claude 网页版或桌面版里，到技能设置里上传这个压缩包。Claude Code、Codex 这类装在电脑上的工具，仍然要在电脑上安装。
+3. Claude Code、Codex 这类装在电脑上的工具，仍然要在电脑上安装。
 
 ### 电脑上，一次装到多个工具
 
